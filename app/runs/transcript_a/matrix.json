@@ -1,0 +1,516 @@
+{
+  "business": {
+    "pain_points": [
+      {
+        "statement": "Dispatcher workflow involves significant manual data entry between the custom dispatch tool (Routemaster) and Salesforce.",
+        "confidence": "high",
+        "source_excerpt": "The problem starts the moment they make a match. The dispatcher then has to manually go into Salesforce and update the opportunity record with the truck assignment, the driver, the pickup time, and the rate.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The driver mobile app is too basic, leading drivers to rely on phone calls, consuming dispatcher time.",
+        "confidence": "high",
+        "source_excerpt": "Drivers can see their assigned load, accept it, and update status \u00e2\u20ac\u201d at-pickup, loaded, at-delivery, delivered. That's it. They can't take photos, they can't flag issues, they can't message the dispatcher. So what happens is drivers fall back to phone calls. Every dispatcher tells me they spend two to three hours a day on the phone with drivers because the app doesn't do what they need.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Invoicing reconciliation is manual, error-prone, and results in significant delays (3 weeks behind).",
+        "confidence": "high",
+        "source_excerpt": "Right now they're three weeks behind. Three weeks of revenue we should have invoiced is just sitting there. ... Because the data doesn't line up. The driver might mark a load delivered at 2pm in the app, but the actual proof of delivery shows 4pm, and the dispatcher entered 3:30 in Routemaster, and the rate confirmation has a different load number than what's in Salesforce because the dispatcher mistyped it. So finance is doing detective work on every single invoice.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Incomplete tech integration from recent acquisitions.",
+        "confidence": "medium",
+        "source_excerpt": "Northwind grew 40% in 2024 by acquiring two smaller brokerages. Tech integration from those acquisitions is incomplete.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Finance is struggling with reconciliation due to data misalignment.",
+        "confidence": "high",
+        "source_excerpt": "So finance is doing detective work on every single invoice. They have one person doing it full-time and she's drowning.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Cash flow is at risk due to delayed invoicing.",
+        "confidence": "high",
+        "source_excerpt": "Yeah, and this one is what's actually putting us at risk. So when a load is delivered, the driver marks it delivered in the app, the dispatcher confirms it in Routemaster, and then someone in finance has to reconcile the rate confirmation, the bill of lading, the actual delivery time, and any accessorials before they can invoice. Right now they're three weeks behind. Three weeks of revenue we should have invoiced is just sitting there.",
+        "contradiction_note": null
+      }
+    ],
+    "desired_state": [
+      {
+        "statement": "Reduce average dispatcher time per load from 12 minutes to 8 minutes.",
+        "confidence": "high",
+        "source_excerpt": "I think the cleanest metric is dispatch time per load. Right now our average dispatcher takes about twelve minutes to fully process a load through all three systems. If we can get that to eight minutes \u00e2\u20ac\u201d call it a thirty percent reduction \u00e2\u20ac\u201d that's a real productivity win and it pays for itself in headcount we don't have to hire next year.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Reduce Days Sales Outstanding (DSO) for invoicing to industry standard (approx. 5 days).",
+        "confidence": "high",
+        "source_excerpt": "And if we fix invoicing reconciliation, the secondary metric is days-sales-outstanding, which should drop from where we are now back to industry standard, which is about five days.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Improve data accuracy to eliminate manual reconciliation in finance.",
+        "confidence": "high",
+        "source_excerpt": "Because the data doesn't line up. ... So finance is doing detective work on every single invoice.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Eventually address all three pain points: dispatcher workflow, driver app, and invoicing.",
+        "confidence": "high",
+        "source_excerpt": "Yes. And to be clear \u00e2\u20ac\u201d I want all three eventually. I just don't think we should boil the ocean.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Avoid creating new compliance work for the Head of Compliance.",
+        "confidence": "medium",
+        "source_excerpt": "It's not officially in scope for this engagement, but if your approach can avoid creating new compliance work for him, that's a quiet point in your favor.",
+        "contradiction_note": null
+      }
+    ],
+    "success_criteria": [
+      {
+        "statement": "Achieve a 30% reduction in dispatch time per load (from 12 to 8 minutes).",
+        "confidence": "high",
+        "source_excerpt": "If we can get that to eight minutes \u00e2\u20ac\u201d call it a thirty percent reduction \u00e2\u20ac\u201d that's a real productivity win and it pays for itself in headcount we don't have to hire next year.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Reduce Days Sales Outstanding (DSO) to approximately 5 days.",
+        "confidence": "high",
+        "source_excerpt": "and if we fix invoicing reconciliation, the secondary metric is days-sales-outstanding, which should drop from where we are now back to industry standard, which is about five days.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Pilot in production by end of Q3 (September 30).",
+        "confidence": "high",
+        "source_excerpt": "Q3 is because Rita \u00e2\u20ac\u201d our CFO \u00e2\u20ac\u201d agreed to the budget on the condition that we have something measurable in production by end of September.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Phase 1 engagement completed within 6 months.",
+        "confidence": "medium",
+        "source_excerpt": "The six months is roughly what I told her I thought we'd need to make a real dent. It's not a hard number, it's a budgeting horizon.",
+        "contradiction_note": null
+      }
+    ],
+    "risks_unknowns": [
+      {
+        "statement": "The CFO (Rita) is skeptical of consulting engagements due to a past negative experience.",
+        "confidence": "high",
+        "source_excerpt": "Rita Donovan \u00e2\u20ac\u201d CFO. Controls the budget. Skeptical of consulting engagements; got burned by a previous vendor in 2023.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The budget for Phase 1 is not explicitly disclosed in writing, only a range ($250k-$400k) hinted at.",
+        "confidence": "medium",
+        "source_excerpt": "No hard number disclosed in writing. (Sarah has hinted at a range in conversation.) ... I've earmarked $250,000 to $400,000 for Phase 1, depending on scope.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Preference for fixed-fee with milestone payments over Time & Materials.",
+        "confidence": "medium",
+        "source_excerpt": "Strong preference for fixed-fee with milestone payments over T&M.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The exact details and impact of the November ELD compliance deadline are unclear.",
+        "confidence": "medium",
+        "source_excerpt": "There's an ELD compliance deadline in November \u00e2\u20ac\u201d federal mandate update. Rajiv, our head of compliance, owns it. It's not officially in scope for this engagement, details unclear, will be discussed on the call.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Northwind is talking to two other consulting firms.",
+        "confidence": "high",
+        "source_excerpt": "This is a competitive engagement \u00e2\u20ac\u201d they are also talking to two other firms. ... Two others. I'm being upfront about that.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The CFO's funding approval is conditional on measurable results by end of September.",
+        "confidence": "high",
+        "source_excerpt": "Q3 is because Rita \u00e2\u20ac\u201d our CFO \u00e2\u20ac\u201d agreed to the budget on the condition that we have something measurable in production by end of September. Otherwise the funding gets pulled into other projects.",
+        "contradiction_note": null
+      }
+    ]
+  },
+  "technical": {
+    "pain_points": [
+      {
+        "statement": "Custom Rails 5 dispatch tool (Routemaster) is 7 years old and requires manual integration steps.",
+        "confidence": "high",
+        "source_excerpt": "Our dispatcher workflow is killing us. Too much manual entry between our custom dispatch tool and Salesforce... The dispatcher then has to manually go into Salesforce and update the opportunity record...",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Custom React Native driver mobile app (built in 2023) lacks essential features (photo upload, issue flagging, messaging).",
+        "confidence": "high",
+        "source_excerpt": "Drivers can see their assigned load, accept it, and update status \u00e2\u20ac\u201d at-pickup, loaded, at-delivery, delivered. That's it. They can't take photos, they can't flag issues, they can't message the dispatcher.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Lack of a data warehouse or robust Business Intelligence (BI) capabilities; BI relies on Excel exports from Salesforce.",
+        "confidence": "high",
+        "source_excerpt": "Data warehouse: None (BI is run out of Excel exports from Salesforce)",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The custom dispatch tool (Routemaster) is internally maintained by only 2 engineers.",
+        "confidence": "medium",
+        "source_excerpt": "Dispatch tool: Custom Rails 5 app, internally maintained by 2 engineers",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Data misalignment between systems (Routemaster, Salesforce, driver app) due to manual entry and app limitations.",
+        "confidence": "high",
+        "source_excerpt": "Because the data doesn't line up. The driver might mark a load delivered at 2pm in the app, but the actual proof of delivery shows 4pm, and the dispatcher entered 3:30 in Routemaster, and the rate confirmation has a different load number than what's in Salesforce because the dispatcher mistyped it.",
+        "contradiction_note": null
+      }
+    ],
+    "desired_state": [
+      {
+        "statement": "Streamline data flow between dispatch, CRM, and driver app to reduce manual entry.",
+        "confidence": "high",
+        "source_excerpt": "Too much manual entry between our custom dispatch tool and Salesforce, drivers hate the mobile app, and finance is 3 weeks behind on invoicing because the data never lines up. We need help figuring out where to start.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Enhance driver mobile app functionality to include photo uploads, issue flagging, and direct messaging.",
+        "confidence": "high",
+        "source_excerpt": "They can't take photos, they can't flag issues, they can't message the dispatcher.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Improve data integrity and consistency across all systems.",
+        "confidence": "high",
+        "source_excerpt": "Because the data doesn't line up. ... So finance is doing detective work on every single invoice.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Avoid a full rebuild of the custom dispatch tool (Routemaster) in favor of incremental changes.",
+        "confidence": "high",
+        "source_excerpt": "I need a partner who can help me make the case for incremental change instead of a full rebuild. The rebuild is a 12-month project minimum and we don't have 12 months.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Establish a foundation for better data utilization and BI.",
+        "confidence": "low",
+        "source_excerpt": "Data warehouse: None (BI is run out of Excel exports from Salesforce)",
+        "contradiction_note": null
+      }
+    ],
+    "success_criteria": [
+      {
+        "statement": "Reduction in manual data entry steps for dispatchers.",
+        "confidence": "high",
+        "source_excerpt": "The dispatcher then has to manually go into Salesforce and update the opportunity record... So it's three systems for one assignment, and the dispatcher is the integration layer.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Increased driver adoption and usage of the mobile app due to enhanced features.",
+        "confidence": "medium",
+        "source_excerpt": "Drivers can see their assigned load, accept it, and update status \u00e2\u20ac\u201d at-pickup, loaded, at-delivery, delivered. That's it. They can't take photos, they can't flag issues, they can't message the dispatcher.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Improved data accuracy in Salesforce and NetSuite.",
+        "confidence": "high",
+        "source_excerpt": "Because the data doesn't line up. The driver might mark a load delivered at 2pm in the app, but the actual proof of delivery shows 4pm, and the dispatcher entered 3:30 in Routemaster, and the rate confirmation has a different load number than what's in Salesforce because the dispatcher mistyped it.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Proposal addresses the technical approach to Routemaster, considering incremental changes over a full rebuild.",
+        "confidence": "high",
+        "source_excerpt": "Marcus will want to dig into the technical approach \u00e2\u20ac\u201d he has strong opinions about Routemaster because he built half of it. ... I need a partner who can help me make the case for incremental change instead of a full rebuild. The rebuild is a 12-month project minimum and we don't have 12 months. ... Please do. ... I'll make sure the proposal addresses the rebuild question head-on rather than ducking it.",
+        "contradiction_note": null
+      }
+    ],
+    "risks_unknowns": [
+      {
+        "statement": "CTO Marcus Patel has strong opinions and is likely to push for a full rebuild of the custom dispatch tool (Routemaster).",
+        "confidence": "high",
+        "source_excerpt": "Marcus Patel \u00e2\u20ac\u201d CTO. Required for technical sign-off. Owns the dispatch tool (custom Rails app, ~7 years old). Has been pushing internally for a full rebuild. ... Marcus will want to dig into the technical approach \u00e2\u20ac\u201d he has strong opinions about Routemaster because he built half of it. How likely is Marcus to want to rebuild Routemaster from scratch? [pause] Pretty likely. He's been pushing for that for a year.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The custom dispatch tool (Routemaster) is maintained by only two engineers, potentially limiting capacity for integration work.",
+        "confidence": "medium",
+        "source_excerpt": "Dispatch tool: Custom Rails 5 app, internally maintained by 2 engineers",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The current state and capabilities of the driver mobile app are not fully detailed.",
+        "confidence": "medium",
+        "source_excerpt": "Driver mobile app: Custom React Native app, last major update in 2023",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The company is currently evaluating TMS vendors, indicating potential future changes to the tech stack.",
+        "confidence": "medium",
+        "source_excerpt": "TMS (Transportation Management System): Currently evaluating vendors. No selection made.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Potential resistance to modifying the existing custom dispatch tool if it's perceived as stable despite integration issues.",
+        "confidence": "low",
+        "source_excerpt": "The system is ugly but the matching logic is solid because we built it ourselves over seven years.",
+        "contradiction_note": null
+      }
+    ]
+  },
+  "operational": {
+    "pain_points": [
+      {
+        "statement": "Dispatchers spend 2-3 hours per day on phone calls with drivers due to limitations of the mobile app.",
+        "confidence": "high",
+        "source_excerpt": "Every dispatcher tells me they spend two to three hours a day on the phone with drivers because the app doesn't do what they need.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Finance team is overwhelmed with manual invoice reconciliation, leading to a 3-week backlog.",
+        "confidence": "high",
+        "source_excerpt": "Right now they're three weeks behind. Three weeks of revenue we should have invoiced is just sitting there. ... So finance is doing detective work on every single invoice. They have one person doing it full-time and she's drowning.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "High volume of loads handled per dispatcher (60-90 per day) exacerbates workflow issues.",
+        "confidence": "high",
+        "source_excerpt": "How many of those assignments does a single dispatcher do per day? Sixty to ninety. Per dispatcher. And we have forty dispatchers.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Dispatcher acts as the manual integration layer between different systems.",
+        "confidence": "high",
+        "source_excerpt": "So it's three systems for one assignment, and the dispatcher is the integration layer.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Incomplete integration of technology from acquired companies.",
+        "confidence": "medium",
+        "source_excerpt": "Northwind grew 40% in 2024 by acquiring two smaller brokerages. Tech integration from those acquisitions is incomplete.",
+        "contradiction_note": null
+      }
+    ],
+    "desired_state": [
+      {
+        "statement": "Reduce dispatcher time spent on manual data entry and phone calls.",
+        "confidence": "high",
+        "source_excerpt": "The dispatcher then has to manually go into Salesforce and update the opportunity record... So it's three systems for one assignment, and the dispatcher is the integration layer. ... Every dispatcher tells me they spend two to three hours a day on the phone with drivers because the app doesn't do what they need.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Enable finance to invoice accurately and promptly, reducing the backlog.",
+        "confidence": "high",
+        "source_excerpt": "Right now they're three weeks behind. Three weeks of revenue we should have invoiced is just sitting there. ... So finance is doing detective work on every single invoice.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Improve driver communication and status updates through a more functional mobile app.",
+        "confidence": "high",
+        "source_excerpt": "Drivers can see their assigned load, accept it, and update status \u00e2\u20ac\u201d at-pickup, loaded, at-delivery, delivered. That's it. They can't take photos, they can't flag issues, they can't message the dispatcher.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Prioritize fixing invoicing reconciliation as the most urgent operational issue.",
+        "confidence": "high",
+        "source_excerpt": "Honestly, invoicing is the bleeding wound. We need to fix that first. Three weeks of A/R behind is real money and it's getting worse.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Address dispatcher workflow issues as the upstream cause of data errors.",
+        "confidence": "high",
+        "source_excerpt": "Second is the dispatcher workflow \u00e2\u20ac\u201d that's the source of the bad data that breaks invoicing, so fixing it would also fix invoicing over time, but it'll take longer to ship.",
+        "contradiction_note": null
+      }
+    ],
+    "success_criteria": [
+      {
+        "statement": "Reduction in average time dispatchers spend on phone calls with drivers.",
+        "confidence": "high",
+        "source_excerpt": "Every dispatcher tells me they spend two to three hours a day on the phone with drivers because the app doesn't do what they need.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Reduction in the backlog of un-invoiced loads.",
+        "confidence": "high",
+        "source_excerpt": "Right now they're three weeks behind. Three weeks of revenue we should have invoiced is just sitting there.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Decrease in the number of errors or discrepancies found during invoice reconciliation.",
+        "confidence": "high",
+        "source_excerpt": "Because the data doesn't line up. ... So finance is doing detective work on every single invoice.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Measurable improvement in dispatcher efficiency (e.g., reduced time per load).",
+        "confidence": "high",
+        "source_excerpt": "I think the cleanest metric is dispatch time per load. Right now our average dispatcher takes about twelve minutes to fully process a load through all three systems. If we can get that to eight minutes \u00e2\u20ac\u201d call it a thirty percent reduction",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Successful pilot deployment of invoicing or dispatcher workflow improvements by end of Q3.",
+        "confidence": "high",
+        "source_excerpt": "Q3 is because Rita \u00e2\u20ac\u201d our CFO \u00e2\u20ac\u201d agreed to the budget on the condition that we have something measurable in production by end of September.",
+        "contradiction_note": null
+      }
+    ],
+    "risks_unknowns": [
+      {
+        "statement": "The priority order for addressing pain points (invoicing first, then dispatcher workflow, then driver app) may shift.",
+        "confidence": "high",
+        "source_excerpt": "Honestly, invoicing is the bleeding wound. We need to fix that first. ... Second is the dispatcher workflow ... Third is the driver app. It's a quality-of-life issue but it's not on fire.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Potential for resistance from dispatchers or drivers to changes in their workflows or tools.",
+        "confidence": "low",
+        "source_excerpt": "Drivers hate the mobile app... Every dispatcher tells me they spend two to three hours a day on the phone with drivers because the app doesn't do what they need.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The exact nature of the ELD compliance update and its potential impact on operations is unknown.",
+        "confidence": "medium",
+        "source_excerpt": "There's an ELD compliance deadline in November \u00e2\u20ac\u201d federal mandate update. ... details unclear, will be discussed on the call.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The capacity of the finance team to adopt new processes or tools is not fully understood.",
+        "confidence": "low",
+        "source_excerpt": "So finance is doing detective work on every single invoice. They have one person doing it full-time and she's drowning.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The impact of incomplete tech integration from acquisitions on the proposed solution is unclear.",
+        "confidence": "medium",
+        "source_excerpt": "Tech integration from those acquisitions is incomplete.",
+        "contradiction_note": null
+      }
+    ]
+  },
+  "strategic": {
+    "pain_points": [
+      {
+        "statement": "Current operational inefficiencies (manual entry, app limitations, reconciliation delays) hinder scalability and growth.",
+        "confidence": "medium",
+        "source_excerpt": "Our dispatcher workflow is killing us. Too much manual entry between our custom dispatch tool and Salesforce, drivers hate the mobile app, and finance is 3 weeks behind on invoicing because the data never lines up.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Incomplete technology integration from recent acquisitions poses a strategic risk.",
+        "confidence": "medium",
+        "source_excerpt": "Northwind grew 40% in 2024 by acquiring two smaller brokerages. Tech integration from those acquisitions is incomplete.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Past negative experience with a vendor has made the CFO cautious about new engagements.",
+        "confidence": "high",
+        "source_excerpt": "Rita Donovan \u00e2\u20ac\u201d CFO. Controls the budget. Skeptical of consulting engagements; got burned by a previous vendor in 2023.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The company is currently evaluating TMS vendors, indicating a potential strategic shift in core systems.",
+        "confidence": "medium",
+        "source_excerpt": "TMS (Transportation Management System): Currently evaluating vendors. No selection made.",
+        "contradiction_note": null
+      }
+    ],
+    "desired_state": [
+      {
+        "statement": "Achieve operational efficiency that supports continued company growth.",
+        "confidence": "medium",
+        "source_excerpt": "Northwind grew 40% in 2024 by acquiring two smaller brokerages. Tech integration from those acquisitions is incomplete.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Establish a clear roadmap for technology improvements, prioritizing incremental change over disruptive, long-term rebuilds.",
+        "confidence": "high",
+        "source_excerpt": "I need a partner who can help me make the case for incremental change instead of a full rebuild. The rebuild is a 12-month project minimum and we don't have 12 months.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Build trust with the CFO by delivering measurable results within budget and timeline.",
+        "confidence": "high",
+        "source_excerpt": "Rita \u00e2\u20ac\u201d our CFO \u00e2\u20ac\u201d agreed to the budget on the condition that we have something measurable in production by end of September. Otherwise the funding gets pulled into other projects. ... I'd rather come in at the lower end and earn the next phase than overpromise. We've been burned by vendors who quoted big and delivered late.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Ensure technology solutions align with business priorities, particularly addressing cash flow (invoicing) and operational bottlenecks (dispatch).",
+        "confidence": "high",
+        "source_excerpt": "Honestly, invoicing is the bleeding wound. We need to fix that first. Three weeks of A/R behind is real money and it's getting worse. Second is the dispatcher workflow \u00e2\u20ac\u201d that's the source of the bad data that breaks invoicing...",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Future-proof operations by addressing foundational data and integration issues.",
+        "confidence": "low",
+        "source_excerpt": "Data warehouse: None (BI is run out of Excel exports from Salesforce)",
+        "contradiction_note": null
+      }
+    ],
+    "success_criteria": [
+      {
+        "statement": "Successful completion of Phase 1 within the 6-month timeframe and within the $250k-$400k budget range.",
+        "confidence": "medium",
+        "source_excerpt": "The six months is roughly what I told her I thought we'd need to make a real dent. It's not a hard number, it's a budgeting horizon. ... I've earmarked $250,000 to $400,000 for Phase 1, depending on scope.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Demonstrable improvement in key operational metrics (dispatch time, DSO) by end of Q3.",
+        "confidence": "high",
+        "source_excerpt": "If we can get that to eight minutes \u00e2\u20ac\u201d call it a thirty percent reduction ... And if we fix invoicing reconciliation, the secondary metric is days-sales-outstanding, which should drop from where we are now back to industry standard, which is about five days. ... Q3 is because Rita \u00e2\u20ac\u201d our CFO \u00e2\u20ac\u201d agreed to the budget on the condition that we have something measurable in production by end of September.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Positive reception of the proposed technical approach by the CTO, balancing incremental improvements with long-term vision.",
+        "confidence": "high",
+        "source_excerpt": "Marcus will want to dig into the technical approach \u00e2\u20ac\u201d he has strong opinions about Routemaster because he built half of it. ... I need a partner who can help me make the case for incremental change instead of a full rebuild.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "Clear alignment between the proposed solution and Northwind's strategic goals for growth and efficiency.",
+        "confidence": "medium",
+        "source_excerpt": "Northwind grew 40% in 2024 by acquiring two smaller brokerages. Tech integration from those acquisitions is incomplete.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The engagement builds confidence with the CFO, potentially leading to future phases.",
+        "confidence": "high",
+        "source_excerpt": "I'd rather come in at the lower end and earn the next phase than overpromise.",
+        "contradiction_note": null
+      }
+    ],
+    "risks_unknowns": [
+      {
+        "statement": "The company is in the process of selecting a new TMS, which could impact or be impacted by the proposed solution.",
+        "confidence": "medium",
+        "source_excerpt": "TMS (Transportation Management System): Currently evaluating vendors. No selection made.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The CTO's preference for a full rebuild of Routemaster could create strategic misalignment if not managed.",
+        "confidence": "high",
+        "source_excerpt": "Has been pushing internally for a full rebuild. ... Pretty likely. He's been pushing for that for a year. ... I need a partner who can help me make the case for incremental change instead of a full rebuild.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The CFO's skepticism and past negative vendor experience could lead to budget constraints or premature termination of the engagement.",
+        "confidence": "high",
+        "source_excerpt": "Skeptical of consulting engagements; got burned by a previous vendor in 2023. ... Otherwise the funding gets pulled into other projects.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The scope and impact of the upcoming ELD compliance mandate are not yet understood.",
+        "confidence": "medium",
+        "source_excerpt": "There's an ELD compliance deadline in November \u00e2\u20ac\u201d federal mandate update. ... details unclear, will be discussed on the call.",
+        "contradiction_note": null
+      },
+      {
+        "statement": "The long-term strategy for the custom dispatch tool (Routemaster) versus a potential new TMS is not defined.",
+        "confidence": "low",
+        "source_excerpt": "Dispatch tool: Custom Rails 5 app, internally maintained by 2 engineers ... TMS (Transportation Management System): Currently evaluating vendors. No selection made.",
+        "contradiction_note": null
+      }
+    ]
+  }
+}

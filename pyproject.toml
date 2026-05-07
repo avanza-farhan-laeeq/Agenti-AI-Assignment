@@ -1,0 +1,16 @@
+[project]
+name = "client-proposal-pipeline"
+version = "0.1.0"
+description = "Multi-agent proposal pipeline"
+requires-python = ">=3.11"
+
+dependencies = [
+    "crewai",
+    "litellm",
+    "pydantic>=2.0",
+    "typer",
+    "rich",
+    "structlog",
+    "pytest",
+    "python-dotenv"
+]

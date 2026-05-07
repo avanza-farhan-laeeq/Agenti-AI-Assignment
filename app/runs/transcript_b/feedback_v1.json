@@ -1,0 +1,10 @@
+{
+  "summary": "The user wants to revise the current proposal.",
+  "directives": [
+    "Review the existing proposal.",
+    "Identify areas for improvement or change.",
+    "Implement necessary revisions."
+  ],
+  "priority": "High",
+  "rationale": "The user explicitly requested a revision, indicating a need for changes to the current proposal."
+}

@@ -1,0 +1,48 @@
+{
+  "eval": "proposal_coherence",
+  "passed": 0,
+  "total": 6,
+  "score": "0/6",
+  "details": {
+    "sections": {
+      "passed": 0,
+      "failed": 6,
+      "details": [
+        {
+          "section": "Executive Summary",
+          "found": false
+        },
+        {
+          "section": "Understanding",
+          "found": false
+        },
+        {
+          "section": "Approach",
+          "found": false
+        },
+        {
+          "section": "Phases",
+          "found": false
+        },
+        {
+          "section": "Pricing",
+          "found": false
+        },
+        {
+          "section": "Open Questions",
+          "found": false
+        }
+      ]
+    },
+    "high_confidence_coverage": {
+      "passed": 0,
+      "failed": 0,
+      "details": []
+    },
+    "contradiction_placement": {
+      "passed": 0,
+      "failed": 0,
+      "details": []
+    }
+  }
+}
